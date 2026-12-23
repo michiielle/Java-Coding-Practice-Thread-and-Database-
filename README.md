@@ -70,7 +70,7 @@ Karena query ke MySQL lokal selesai sangat cepat, dokumentasi tangkapan layar di
 ![Ready State](screenshots/Ready_Stated.png)
 
 ### Empty Input State
-![Empty Input_State](screenshots/empty_state.png)
+![Empty Input State](screenshots/Empty_State.png)
 
 ### Saved State
 ![Saved State](screenshots/Saved_State.png)
